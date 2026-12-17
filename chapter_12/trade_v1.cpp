@@ -9,5 +9,5 @@ double stock_prices::Exchange::next_price() //<1>
         throw std::invalid_argument{"No asset available"}; //<3>
     }
     prices.push_back(asset->get_price()); //<4>
-    return const auto price = asset->next_price(); //<5>
+    return asset->next_price(); //<5>
 }
